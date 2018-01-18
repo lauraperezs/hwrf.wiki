@@ -1,6 +1,6 @@
 # Requerimientos para el modelo HWRF:
 
-# Compiladores
+##  Compiladores
 
 `sudo apt install gcc gfortran`
 
