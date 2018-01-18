@@ -4,7 +4,7 @@
 
 
 # Librerias
-1. El modelo HWRF  consiste de 9 componentes: 
+El modelo HWRF  consiste de 9 componentes: 
 
    * WRFV3 – Weather Research and Forecasting model
    * WPSV3 – WRF Preprocessing System
