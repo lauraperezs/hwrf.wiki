@@ -44,9 +44,9 @@ Se descargaron el la carpeta: /usr/local/Numerical_Models/HWRF/librerias
 
 
     *  netcdf-4.1.3
-      1. export DIR=/usr/local/Numerical_Models/WRF/LIBRARIES
-      2. export CC=gcc
-      3.export FC=gfortran
+     export DIR=/usr/local/Numerical_Models/WRF/LIBRARIES
+     export CC=gcc
+     export FC=gfortran
      export FCFLAGS=-m64
      export F77=gfortran
      export FFLAGS=-m64
