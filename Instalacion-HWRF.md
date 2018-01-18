@@ -38,12 +38,12 @@ Descomprimir cada archivo en: /home/laura/numerical_model/hwrf
     * mpich-3.0.4
     * netcdf-4.1.3
     * Jasper-1.900.1
-    * zlib-1.2.7 
+    *  zlib-1.2.7 
 Se descargaron el la carpeta: /usr/local/Numerical_Models/HWRF/librerias
 2. Cada libreria se hizo lo siguiente:
 
 
-    * netcdf-4.1.3
+    *  netcdf-4.1.3
      export DIR=/usr/local/Numerical_Models/WRF/LIBRARIES
      export CC=gcc
      export FC=gfortran
