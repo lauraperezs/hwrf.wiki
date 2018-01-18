@@ -51,18 +51,13 @@ Se descargaron el la carpeta: /usr/local/Numerical_Models/HWRF/librerias
      export F77=gfortran
      export FFLAGS=-m64
      tar xzvf netcdf-4.1.3.tar.gz #or just .tar if no .gz
+     export DIR=/usr/local/Numerical_Models/HWRF/librerias
+     cd netcdf-4.1.3
+     make
+     make install
+     export PATH=$DIR/netcdf/bin:$PATH
 
-
-     > export DIR=/usr/local/Numerical_Models/HWRF/librerias
-
-
-     >tar -xvf netcdf-4.1.3.tar.gz
-     > cd netcdf-4.1.3
-     >make
-     >make install
-     >export PATH=$DIR/netcdf/bin:$PATH
-
-    * 
+    
 
 
 
