@@ -33,6 +33,8 @@ El modelo HWRF  consiste de 9 componentes:
 Descomprimir cada archivo en: /home/laura/numerical_model/hwrf
 
 # LIBRERIAS
-El
+El modelo requiere las siguientes librerías:
 
-# Código fuen
+*netCDF, pnetCDF, and MPI
+
+# Código fuente
