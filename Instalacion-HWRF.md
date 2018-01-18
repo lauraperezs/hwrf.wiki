@@ -3,7 +3,7 @@
 `sudo apt install gcc gfortran`
 
 
-# Librerias
+# COMPONENTES DEL MODELO HWRF
 El modelo HWRF  consiste de 9 componentes: 
 
    * WRFV3 – Weather Research and Forecasting model
@@ -29,6 +29,8 @@ El modelo HWRF  consiste de 9 componentes:
     * UPP: HWRF_v3.8a_UPP.tar.gz
     * HWRF Run: HWRF_v3.8a_hwrfrun.tar.gz 
 
+      /home/laura/numerical_model/hwrf
 
+# LIBRWRIAS
 
 # Código fuen
