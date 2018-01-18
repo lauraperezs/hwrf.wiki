@@ -16,7 +16,7 @@ El modelo HWRF  consiste de 9 componentes:
    * pomtc – Tropical cyclone version of MPIPOM
    * HWRF Run Component
 
-2. Descargar el código fuente de la página: https://dtcenter.org/HurrWRF/users/downloads/index.php
+1.El código fuente  de los componentes antes mencionados se descargaron de la página: https://dtcenter.org/HurrWRF/users/downloads/index.php
 (se descargó la versión V3.8a(November, 2016)).
 
     * HWRF Utilities: HWRF_v3.8a_hwrf-utilities.tar.gz
