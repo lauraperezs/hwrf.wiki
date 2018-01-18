@@ -4,5 +4,31 @@
 
 
 # Librerias
+1. El modelo HWRF  consiste de 9 componentes: 
 
-# Código fuente
+   •WRFV3 – Weather Research and Forecasting model
+   •WPSV3 – WRF Preprocessing System
+   •UPP – Unified Post-Processor
+   •GSI – Gridpoint Statistical Interpolation
+   •hwrf-utilities – Vortex initialization, utilities, tools, and supplemental libraries
+   •gfdl-vortextracker– Vortex tracker
+   •ncep-coupler – Ocean/atmosphere coupler
+   •pomtc – Tropical cyclone version of MPIPOM
+   •HWRF Run Component
+
+2. Descargar el código fuente de la página: https://dtcenter.org/HurrWRF/users/downloads/index.php
+(se descargó la versión V3.8a(November, 2016)).
+
+    * HWRF Utilities: HWRF_v3.8a_hwrf-utilities.tar.gz
+    * POM-TC: HWRF_v3.8a_pomtc.tar.gz
+    * NCEP Coupler: HWRF_v3.8a_ncep-coupler.tar.gz
+    * GFDL Vortex Tracker: HWRF_v3.8a_gfdl-vortextracker.tar.gz
+    * GSI: HWRF_v3.8a_GSI.tar.gz
+    * WRF: HWRF_v3.8a_WRFV3.tar.gz
+    * WPS: HWRF_v3.8a_WPSV3.tar.gz
+    * UPP: HWRF_v3.8a_UPP.tar.gz
+    * HWRF Run: HWRF_v3.8a_hwrfrun.tar.gz 
+
+
+
+# Código fuen
