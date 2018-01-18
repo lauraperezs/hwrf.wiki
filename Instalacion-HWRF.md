@@ -1,3 +1,4 @@
+Requerimientos para el modelo HWRF:
 # Compiladores
 
 `sudo apt install gcc gfortran`
@@ -16,7 +17,7 @@ El modelo HWRF  consiste de 9 componentes:
    * pomtc – Tropical cyclone version of MPIPOM
    * HWRF Run Component
 
-1.El código fuente  de los componentes antes mencionados se descargaron de la página: https://dtcenter.org/HurrWRF/users/downloads/index.php
+1.El código fuente  de los componentes antes mencionados se descargaron  de la página: https://dtcenter.org/HurrWRF/users/downloads/index.php
 (se descargó la versión V3.8a(November, 2016)).
 
     * HWRF Utilities: HWRF_v3.8a_hwrf-utilities.tar.gz
@@ -28,9 +29,9 @@ El modelo HWRF  consiste de 9 componentes:
     * WPS: HWRF_v3.8a_WPSV3.tar.gz
     * UPP: HWRF_v3.8a_UPP.tar.gz
     * HWRF Run: HWRF_v3.8a_hwrfrun.tar.gz 
+Descomprimir cada archivo en: /home/laura/numerical_model/hwrf
 
-      /home/laura/numerical_model/hwrf
-
-# LIBRWRIAS
+# LIBRERIAS
+El
 
 # Código fuen
