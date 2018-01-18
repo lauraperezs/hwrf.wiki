@@ -44,13 +44,13 @@ Se descargaron el la carpeta: /usr/local/Numerical_Models/HWRF/librerias
 
 
     * netcdf-4.1.3
-     >export DIR=/usr/local/Numerical_Models/WRF/LIBRARIES
-     >export CC=gcc
-     >export FC=gfortran
-     >export FCFLAGS=-m64
-     >export F77=gfortran
-     >export FFLAGS=-m64
-     >tar xzvf netcdf-4.1.3.tar.gz #or just .tar if no .gz
+     export DIR=/usr/local/Numerical_Models/WRF/LIBRARIES
+     export CC=gcc
+     export FC=gfortran
+     export FCFLAGS=-m64
+     export F77=gfortran
+     export FFLAGS=-m64
+     tar xzvf netcdf-4.1.3.tar.gz #or just .tar if no .gz
 
 
      > export DIR=/usr/local/Numerical_Models/HWRF/librerias
