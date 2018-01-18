@@ -38,9 +38,9 @@ Descomprimir cada archivo en: /home/laura/numerical_model/hwrf
     * mpich-3.0.4
     * netcdf-4.1.3
     * Jasper-1.900.1
-    *  zlib-1.2.7 
+    * zlib-1.2.7 
 Se descargaron el la carpeta: /usr/local/Numerical_Models/HWRF/librerias
-2. Cada libreria se hizo lo siguiente:
+2. Cada libreria se hizo lo siguiente: Colocar cada comando en consola.Recordar que son comandos cuando se tiene bach.
 
 
     *  netcdf-4.1.3
@@ -53,7 +53,7 @@ Se descargaron el la carpeta: /usr/local/Numerical_Models/HWRF/librerias
      tar xzvf netcdf-4.1.3.tar.gz #or just .tar if no .gz
      export DIR=/usr/local/Numerical_Models/HWRF/librerias
      cd netcdf-4.1.3
-     ./configure —prefix=$DIR/netcdf —disable-dap —disable-netcdf-4 —disable-shared
+     ./configure —prefix=$DIR/netcdf --disable-dap --disable-netcdf-4 —disable-shared
      make
      make install
      export PATH=$DIR/netcdf/bin:$PATH
@@ -61,7 +61,21 @@ Se descargaron el la carpeta: /usr/local/Numerical_Models/HWRF/librerias
      cd ..
     
 
+    * Jasper-1.900.1
+    tar xzvf jasper-1.900.1.tar.gz
+    cd jasper-1.900.1
+   ./configure --prefix=$DIR/grib2
+    make
+     make install
+     cd ..
 
+   * zlib-1.2.7 
+     tar xzvf libpng-1.2.50.tar.gz
+      cd libpng-1.2.50
+      ./configure --prefix=$DIR/grib2
+      make
+      make install
+      cd ..
 
 
 # Código fuente
